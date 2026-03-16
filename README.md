@@ -101,4 +101,4 @@ JOIN AMAZON_DB.DW.PRODUCTS p ON r.product_id = p.product_id;
 
 ## 👨‍💻 Author
 
-**Atharva Devne**  
+**Atharv Dabadgaonkar**  
